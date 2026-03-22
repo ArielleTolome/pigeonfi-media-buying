@@ -1,0 +1,8 @@
+# build artifacts / injector scripts — don't need these in the repo
+inject.py
+inject2.py
+platforms.html
+additions.html
+*.pyc
+__pycache__/
+.DS_Store
